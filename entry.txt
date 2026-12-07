@@ -1,1 +1,1 @@
-Opened this repo at 2am: node_modules committed, .env public, utils_FINAL2.js imports itself, TODOs older than the intern, and the only test is 'works on my machine' — a crime scene where git blame is the only witness.
+Opened this repo at 2am: node_modules committed, .env public, utils_FINAL2 imports itself, and the only test is 'works on my machine' — git blame is the only witness.

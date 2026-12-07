@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the one-line codebase roast and copy it to the output directory.
+"""Validate and print the one-line codebase roast, copying it to output.
 
 Standard library only. Deterministic: no network, randomness, or timestamps,
 so every run prints and copies exactly the same line.
@@ -14,8 +14,8 @@ from pathlib import Path
 
 LINE = (
     "Opened this repo at 2am: node_modules committed, .env public, "
-    "utils_FINAL2.js imports itself, and the only test is "
-    "'works on my machine' \u2014 a crime scene with git history."
+    "utils_FINAL2 imports itself, and the only test is "
+    "'works on my machine' \u2014 git blame is the only witness."
 )
 MAX_CHARS = 180
 
